@@ -49,7 +49,7 @@ public final class PictureManager {
     /** Текстура, исходник и список источника, которых никто не держал столько миллисекунд, выгружаются. Картина держит своё каждый тик (keepAlive), пока её сущность есть на клиенте, то есть пока загружен её чанк: выгрузился чанк - через пару секунд выгружается и картинка. Свои правила по расстоянию и времени не нужны. */
     static final long RELEASE_AFTER_MS = 5_000L;
     /** Исходник после декодирования сразу уменьшается до этого размера — больше для стилизации не нужно. */
-    private static final int MAX_SOURCE_SIZE = 2048;
+    private static final int MAX_SOURCE_SIZE = 4096;
     /** Кадры анимации: каждый не больше этого по большей стороне, а все вместе — не больше ANIMATION_PIXELS пикселей (кадров бывают сотни). */
     private static final int MAX_ANIMATION_SIZE = 512;
     private static final long ANIMATION_PIXELS = 16L * 1024 * 1024;

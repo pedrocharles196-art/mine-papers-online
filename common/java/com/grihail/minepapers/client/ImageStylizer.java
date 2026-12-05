@@ -11,7 +11,7 @@ import com.grihail.minepapers.picture.PuzzleGroup;
 public final class ImageStylizer {
 
     /** Предельный размер итоговой текстуры по большей стороне. */
-    private static final int MAX_TEXTURE = 1024;
+    private static final int MAX_TEXTURE = 8192;
 
     /** Оттенки цветов карт, доступные в выживании (180, 220, 255 из 255). */
     private static final int[] MAP_SHADES = { 180, 220, 255 };

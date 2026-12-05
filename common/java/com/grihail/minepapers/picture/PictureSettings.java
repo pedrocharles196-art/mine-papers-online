@@ -64,7 +64,7 @@ public class PictureSettings {
     public static final float MIN_SIZE_BLOCKS = PIXEL;
     public static final float MAX_SIZE_BLOCKS = 64f;
     public static final int MIN_PPB = 1;
-    public static final int MAX_PPB = 256;
+    public static final int MAX_PPB = 4096;
     public static final int MAX_TITLE = 64;
     /** Ширина багета в пикселях: по умолчанию (и в картинах прежних версий) 2, больше половины холста не бывает. */
     public static final int DEFAULT_MOLDING = 2, MAX_MOLDING = (int) (MAX_SIZE_BLOCKS * 16 / 2);
